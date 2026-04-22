@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Шатко Дарья — Дизайн & Разработка</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="icon" href="image/logo2.png" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;700;900&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-orbs">
+    <div class="lo lo1"><div class="lo-dot"></div></div>
+    <div class="lo lo2"><div class="lo-dot lo-dot2"></div></div>
+    <div class="lo lo3"></div>
+    <div class="lo-core"></div>
+  </div>
+  <div class="loader-text">
+    <span class="lt-name">ШАТКО ДАРЬЯ</span>
+    <span class="lt-sub">Дизайн & Разработка</span>
+  </div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<canvas id="bg-canvas"></canvas>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<nav id="nav">
+  <div class="nav-inner" id="navInner">
+    <div class="nav-indicator" id="navInd"></div>
+    <a class="nav-link" data-page="about" href="#">Обо мне</a>
+    <a class="nav-link active" data-page="home" href="#">Главная</a>
+    <a class="nav-link" data-page="services" href="#">Услуги</a>
+    <a class="nav-link" data-page="company" href="#">Проекты</a>
+  </div>
+</nav>
+
+<main>
+
+<div id="page-home" class="page active">
+<div class="wrap">
+
+  <div class="hero r s1">
+    <div>
+      <h1 class="hero-title">
+        <em>ДИЗАЙНЕР</em><br>
+        ПРОГРАММИСТ<br>
+        <em>ЛЕГЕНДА</em>
+      </h1>
+      <p class="hero-typewriter"><span id="typewriter"></span><span class="tw-cursor">|</span></p>
+    </div>
+    <div class="orbs">
+      <div class="orb orb1"><div class="orb-dot"></div></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+  </div>
+
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>ДИЗАЙН</span><span class="mq-dot">◆</span>
+      <span>UI/UX</span><span class="mq-dot">◆</span>
+      <span>КОД</span><span class="mq-dot">◆</span>
+      <span>FIGMA</span><span class="mq-dot">◆</span>
+      <span>ИЛЛЮСТРАЦИЯ</span><span class="mq-dot">◆</span>
+      <span>HTML / CSS</span><span class="mq-dot">◆</span>
+      <span>БРЕНДИНГ</span><span class="mq-dot">◆</span>
+      <span>JAVASCRIPT</span><span class="mq-dot">◆</span>
+      <span>ДИЗАЙН</span><span class="mq-dot">◆</span>
+      <span>UI/UX</span><span class="mq-dot">◆</span>
+      <span>КОД</span><span class="mq-dot">◆</span>
+      <span>FIGMA</span><span class="mq-dot">◆</span>
+      <span>ИЛЛЮСТРАЦИЯ</span><span class="mq-dot">◆</span>
+      <span>HTML / CSS</span><span class="mq-dot">◆</span>
+      <span>БРЕНДИНГ</span><span class="mq-dot">◆</span>
+      <span>JAVASCRIPT</span><span class="mq-dot">◆</span>
+    </div>
+  </div>
+
+  <div class="intro r s2">
+    <div>
+      <h2>Привет,<br>я Даша</h2>
+      <p>Рисую дизайн уже больше пяти лет, а три года назад начала ещё и кодить. Делаю интерфейсы, которыми удобно и приятно пользоваться.</p>
+      <p>Обожаю хакатоны и разные творческие задачки — от простых сайтов до небольших игр.</p>
+      <p>Тут я собрала свои лучшие работы и немного инфы про то, чем могу быть полезна.</p>
+    </div>
+    <div>
+      <div class="stack-label">С чем работаю</div>
+      <div class="stack-item"><span class="stack-dot">◆</span> Figma / Adobe XD</div>
+      <div class="stack-item"><span class="stack-dot">◆</span> HTML / CSS / JS</div>
+      <div class="stack-item"><span class="stack-dot">◆</span> React / Vue</div>
+      <div class="stack-item"><span class="stack-dot">◆</span> Диджитал арт</div>
+    </div>
+  </div>
+
+  <div class="home-sv r s3">
+    <div class="hsv-orb-left">
+      <div class="hsv-ring hsv-r1"></div>
+      <div class="hsv-ring hsv-r2"></div>
+      <div class="hsv-ring hsv-r3"><div class="hsv-dot"></div></div>
+    </div>
+    <div>
+      <h2>Что могу сделать:</h2>
+      <ul class="sv-list">
+        <li><span class="sv-ring"></span>Симпатичный дизайн сайта</li>
+        <li><span class="sv-ring"></span>Рабочий сайт или приложение</li>
+        <li><span class="sv-ring"></span>Крутой арт с персонажем</li>
+        <li><span class="sv-ring"></span>Логотип и стиль бренда</li>
+      </ul>
+      <a class="btn" data-page="services" href="#">Глянуть всё <span class="btn-arr">→</span></a>
+    </div>
+    <div class="hsv-orb-right">
+      <div class="hsv-ring hsv-r1" style="animation-direction:reverse"></div>
+      <div class="hsv-ring hsv-r2" style="animation-duration:20s"></div>
+      <div class="hsv-ring hsv-r3" style="animation-direction:reverse"><div class="hsv-dot" style="top:auto;bottom:-5px"></div></div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<div id="page-about" class="page">
+<div class="wrap">
+
+  <div class="about-hero r s1">
+    <div>
+      <div class="tag">Пара слов</div>
+      <h2 class="about-title">Создаю<br><span>годный визуал</span></h2>
+      <p class="about-lead">Я и дизайнер, и разработчик в одном флаконе. Понимаю, как сделать красиво в Figma и как потом всё это правильно перенести в код.</p>
+    </div>
+    <div class="about-deco">
+      <div class="ad ad1"></div>
+      <div class="ad ad2"></div>
+      <div class="ad ad3"><div class="ad-dot"></div></div>
+    </div>
+  </div>
+
+  <div class="exp-counters r s15">
+    <div class="exp-item">
+      <div class="exp-num"><span class="counter" data-target="5">0</span><span class="exp-suf">+</span></div>
+      <div class="exp-label">лет рисую</div>
+    </div>
+    <div class="exp-divider"></div>
+    <div class="exp-item">
+      <div class="exp-num"><span class="counter" data-target="3">0</span></div>
+      <div class="exp-label">года пишу коды</div>
+    </div>
+    <div class="exp-divider"></div>
+    <div class="exp-item">
+      <div class="exp-num"><span class="counter" data-target="2">0</span><span class="exp-suf">×</span></div>
+      <div class="exp-label">лучший дизайн</div>
+    </div>
+    <div class="exp-divider"></div>
+    <div class="exp-item">
+      <div class="exp-num"><span class="counter" data-target="4">0</span><span class="exp-suf">+</span></div>
+      <div class="exp-label">проекта</div>
+    </div>
+  </div>
+  
+  <div class="values r s2">
+    <div class="values-grid">
+      <div class="v-card">
+        <div class="v-num">01</div>
+        <h3>Дизайн с душой</h3>
+        <p>Делаю логотипы, иконки и интерфейсы. Никаких скучных шаблонов — только то, что подходит именно вам.</p>
+      </div>
+      <div class="v-card">
+        <div class="v-num">02</div>
+        <h3>Нормальный код</h3>
+        <p>Пишу чистый код для сайтов и приложений. Люблю сложные задачи и всегда довожу дело до конца.</p>
+      </div>
+      <div class="v-card">
+        <div class="v-num">03</div>
+        <h3>Всегда в движении</h3>
+        <p>Побеждала на хакатонах, запускала веб-игры и сайты. Сейчас делаю мобильное приложение-планер.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<div id="page-services" class="page">
+<div class="wrap">
+
+  <div class="sv-hero r s1">
+    <div class="sv-hero-inner">
+      <div>
+        <div class="tag">Услуги</div>
+        <h2>Чем помогу</h2>
+        <p class="sv-lead">Могу подхватить проект на любом этапе: от первых набросков до готового запуска.</p>
+      </div>
+      <div class="sv-orbs">
+        <div class="sorb sorb1"><div class="sorb-dot"></div></div>
+        <div class="sorb sorb2"></div>
+        <div class="sorb sorb3"><div class="sorb-dot2"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sv-grid-wrap r s2">
+    <div class="sv-grid">
+      <div class="sv-item">
+        <span class="sv-num">01</span>
+        <h3>Дизайн</h3>
+        <p>Рисую понятные и красивые интерфейсы. Чтобы людям было удобно, а бренду — полезно.</p>
+      </div>
+      <div class="sv-item">
+        <span class="sv-num">02</span>
+        <h3>Разработка</h3>
+        <p>Верстаю сайты, делаю SPA. Всё быстро грузится и отлично выглядит на телефонах.</p>
+      </div>
+      <div class="sv-item">
+        <span class="sv-num">03</span>
+        <h3>Иллюстрации</h3>
+        <p>Рисую персонажей, маскотов и уникальные картинки для веба или соцсетей.</p>
+      </div>
+      <div class="sv-item">
+        <span class="sv-num">04</span>
+        <h3>Брендинг</h3>
+        <p>Придумаю логотип и подберу цвета, чтобы вас узнавали из тысячи других.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<div id="page-company" class="page">
+<div class="wrap">
+
+  <div class="co-hero r s1">
+    <div>
+      <div class="tag">Кейсы</div>
+      <h2>Мои <em>работы</em></h2>
+      <p class="co-lead">Тут всё: от простых сайтов до веб-игр. То, что я сделала с любовью.</p>
+    </div>
+    <div class="co-orbs">
+      <div class="co co1"><div class="co-planet"></div></div>
+      <div class="co co2"></div>
+      <div class="co co3"></div>
+    </div>
+  </div>
+
+  <div class="proj-grid-wrap r s2">
+    <div class="proj-cards">
+
+      <div class="proj-card" data-proj="0">
+        <div class="proj-card-img">
+          <img src="image/PulseDrive.jpg" alt="Каршеринг" loading="lazy">
+          <div class="proj-card-hover-overlay">
+            <span>Посмотреть</span>
+          </div>
+        </div>
+        <div class="proj-card-info">
+          <div class="proj-card-tags"><span>Разработка</span><span>Дизайн</span></div>
+          <h3>Каршеринг</h3>
+        </div>
+      </div>
+
+      <div class="proj-card" data-proj="1">
+        <div class="proj-card-img">
+          <img src="image/Pacman.jpg" alt="Pac-Man" loading="lazy">
+          <div class="proj-card-hover-overlay">
+            <span>Посмотреть</span>
+          </div>
+        </div>
+        <div class="proj-card-info">
+          <div class="proj-card-tags"><span>Игра</span><span>JS</span></div>
+          <h3>Pac-Man</h3>
+        </div>
+      </div>
+
+      <div class="proj-card" data-proj="2">
+        <div class="proj-card-img">
+          <img src="image/Project.jpg" alt="Хакатон" loading="lazy">
+          <div class="proj-card-hover-overlay">
+            <span>Посмотреть</span>
+          </div>
+        </div>
+        <div class="proj-card-info">
+          <div class="proj-card-tags"><span>UI/UX</span><span>Хакатон</span></div>
+          <h3>Продукт хакатона</h3>
+        </div>
+      </div>
+
+      <div class="proj-card" data-proj="3">
+        <div class="proj-card-img">
+          <img src="image/task.png" alt="Планер" loading="lazy">
+          <div class="proj-card-hover-overlay">
+            <span>Посмотреть</span>
+          </div>
+        </div>
+        <div class="proj-card-info">
+          <div class="proj-card-tags"><span>Приложение</span><span class="tag-wip">В процессе</span></div>
+          <h3>Планер</h3>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+</div>
+
+<div id="proj-modal" class="proj-modal-overlay">
+  <div class="proj-modal">
+    <button class="proj-modal-close" id="projModalClose">✕</button>
+    <div class="proj-modal-video-wrap" id="projModalVideoWrap">
+      <video id="projModalVideo" controls preload="none">
+        Ваш браузер не поддерживает видео.
+      </video>
+      <div class="proj-modal-no-video" id="projModalNoVideo">
+        <span>🎬</span>
+        <p>Тут скоро будет видео</p>
+      </div>
+    </div>
+    <div class="proj-modal-body">
+      <div class="proj-modal-head">
+        <div class="proj-modal-num" id="projModalNum">01</div>
+        <div class="proj-modal-tags" id="projModalTags"></div>
+      </div>
+      <h2 class="proj-modal-title" id="projModalTitle"></h2>
+      <p class="proj-modal-desc" id="projModalDesc"></p>
+      <div class="proj-modal-meta" id="projModalMeta"></div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="ft-links">
+    <span><a href="#" style="color: rgba(201,169,110,0.5);">Telegram</a></span>
+    <span><a href="https://vk.com/gveeeeeeen" style="color: rgba(201,169,110,0.5);">ВКонтакте</a></span>
+    <span><a href="mailto:shatko07@mail.ru" style="color: rgba(201,169,110,0.5);">shatko07@mail.ru</a></span>
+  </div>
+</footer>
+
+<script src="style/script.js"></script>
+</body>
+</html>
